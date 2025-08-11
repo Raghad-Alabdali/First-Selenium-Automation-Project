@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [freecrm]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="end to end (failed)">
+    <parameter name="browser" value="microsoftedge"/>
+    <classes>
+      <class name="appp.loginpage">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="titleTest"/>
+        </methods>
+      </class> <!-- appp.loginpage -->
+    </classes>
+  </test> <!-- end to end (failed) -->
+</suite> <!-- Failed suite [freecrm] -->
