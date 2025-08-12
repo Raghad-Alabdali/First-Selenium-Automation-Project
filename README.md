@@ -1,6 +1,8 @@
 
 First Selenium Automation Project 🚀
+
 📌 Overview
+
 This is my first Selenium Automation Testing project developed using Java and TestNG.
 The project automates testing for FreeCRM and includes:
 
